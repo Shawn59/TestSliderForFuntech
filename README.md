@@ -1,0 +1,2 @@
+# TestSliderForFuntech
+тестовое задание
